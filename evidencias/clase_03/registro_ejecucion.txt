@@ -1,0 +1,19 @@
+Python 3.10.11 | NumPy 2.2.6 | pandas 2.3.3 | scikit-learn 1.7.2
+
+> python -B laboratorio_3.py
+Arbol accuracy 0.79 importancias [0.182 0.    0.015 0.163 0.238 0.402]
+Bosque accuracy 0.83 importancias [0.181 0.088 0.1   0.196 0.218 0.218]
+PCA forma: (360, 2)
+
+> python -B evidencias/clase_03/laboratorio_3_experimentos.py
+Semilla 42 | entrenamiento 400 | prueba 100
+Importancias en orden: indicador_1, indicador_2, indicador_3, indicador_4, indicador_5, indicador_6
+Modelo | parámetro | accuracy entrenamiento | accuracy prueba | importancias
+Arbol | 2 | 0.7800 | 0.7200 | 0.000000, 0.000000, 0.000000, 0.225667, 0.411908, 0.362425
+Arbol | 4 | 0.8725 | 0.7900 | 0.182146, 0.000000, 0.015233, 0.162639, 0.237526, 0.402456
+Arbol | 8 | 0.9550 | 0.8100 | 0.193017, 0.013163, 0.061431, 0.234162, 0.203324, 0.294903
+Bosque | 30 | 1.0000 | 0.8100 | 0.185741, 0.094827, 0.100189, 0.197287, 0.212918, 0.209037
+Bosque | 100 | 1.0000 | 0.8300 | 0.180595, 0.088173, 0.099911, 0.195655, 0.218127, 0.217539
+Bosque | 200 | 1.0000 | 0.8000 | 0.179738, 0.084231, 0.098702, 0.195924, 0.224130, 0.217275
+PCA 2 | forma (360, 2) | varianza 70.9327%, 29.0673%
+PCA 1 | forma (360, 1) | varianza 70.9327%
